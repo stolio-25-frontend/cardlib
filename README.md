@@ -9,7 +9,7 @@ cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
 cmake --build build
 
 # 실행
-./build/cardlib
+./build/cardlib_runtime
 ```
 
 ```sh
